@@ -1,0 +1,10 @@
+{
+  "name": "The Prismon AI: Digital Spectacle",
+  "description": "The Prismon AI Portal: Um portal digital completo com chat IA, Arcade de jogos interativos e consciência sistêmica. Entre no espetáculo do Circo Digital.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
